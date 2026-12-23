@@ -1,0 +1,19 @@
+observed r=0.665+-0.013 rho=0.356+-0.063 C=0.102+-0.017 sd_u=0.150+-0.007
+lnP c=1.35: r=0.613 rho=0.174 C=0.187 sd_u=0.164  chi2=54.85
+lnP c=1.40: r=0.639 rho=0.237 C=0.153 sd_u=0.152  chi2=17.17
+lnP c=1.42: r=0.652 rho=0.285 C=0.138 sd_u=0.147  chi2=7.25
+lnP c=1.44: r=0.658 rho=0.303 C=0.125 sd_u=0.144  chi2=3.68
+lnP c=1.46: r=0.668 rho=0.334 C=0.116 sd_u=0.139  chi2=3.32
+lnP c=1.48: r=0.674 rho=0.365 C=0.110 sd_u=0.137  chi2=4.67
+lnP c=1.50: r=0.683 rho=0.390 C=0.103 sd_u=0.133  chi2=8.21
+lnP c=1.52: r=0.691 rho=0.421 C=0.097 sd_u=0.130  chi2=14.12
+lnP c=1.55: r=0.706 rho=0.474 C=0.085 sd_u=0.123  chi2=29.91
+n=3 (172 sys): obs r=0.644 rho=0.338 C=0.121 sd_u=0.154 | null r=0.640 rho=0.265 C=0.137 sd_u=0.153
+n=4 (51 sys): obs r=0.679 rho=0.174 C=0.072 sd_u=0.159 | null r=0.679 rho=0.206 C=0.115 sd_u=0.133
+n=5+ (29 sys): obs r=0.688 rho=0.505 C=0.081 sd_u=0.129 | null r=0.701 rho=0.481 C=0.082 sd_u=0.122
+packing fraction (n-1) ln1.46 / span: median 0.51, IQR 0.38-0.69
+Hill cH=6: r=0.528 rho=-0.017 C=0.323 sd_u=0.202  chi2=380.73
+Hill cH=8: r=0.577 rho=0.079 C=0.242 sd_u=0.179  chi2=154.40
+Hill cH=10: r=0.622 rho=0.201 C=0.175 sd_u=0.159  chi2=37.78
+Hill cH=12: r=0.663 rho=0.298 C=0.125 sd_u=0.142  chi2=4.13
+Hill cH=14: r=0.693 rho=0.368 C=0.095 sd_u=0.129  chi2=14.53

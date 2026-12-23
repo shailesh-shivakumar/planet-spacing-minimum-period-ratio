@@ -1,0 +1,41 @@
+
+== DR25 candidates (non-FP)
+systems by multiplicity: {1: 2414, 2: 431, 3: 148, 4: 49, 5: 19, 6: 3}
+adjacent pairs: 959  median P ratio 2.088  median Delta_H 21.9  frac Delta_H<10: 0.064
+  near 1.5: wide(0..+3%)=51 inside(-3%..0)=31
+  near 2.0: wide(0..+3%)=40 inside(-3%..0)=12
+  spacing corr (P_{j+1}/P_j vs P_{j+2}/P_{j+1}): Pearson(log) 0.185, Spearman 0.357, N=315
+  size corr (log R1 vs log R2): Pearson 0.589 N=955
+  gap-ratio <r> for n=3: 0.633 +- 0.018 (N=148)
+  gap-ratio <r> for n=4: 0.709 +- 0.023 (N=98)
+  gap-ratio <r> for n=5: 0.712 +- 0.026 (N=57)
+  gap-ratio <r> for n=6: 0.580 +- 0.071 (N=12)
+  gap-ratio <r> all n>=3: 0.669  [Poisson 0.386, GOE 0.531, GUE 0.600, uniform 1]
+
+== DR25 score>0.9
+systems by multiplicity: {1: 2092, 2: 376, 3: 130, 4: 39, 5: 11, 6: 2}
+adjacent pairs: 801  median P ratio 2.130  median Delta_H 21.6  frac Delta_H<10: 0.065
+  near 1.5: wide(0..+3%)=41 inside(-3%..0)=25
+  near 2.0: wide(0..+3%)=35 inside(-3%..0)=10
+  spacing corr (P_{j+1}/P_j vs P_{j+2}/P_{j+1}): Pearson(log) 0.183, Spearman 0.321, N=249
+  size corr (log R1 vs log R2): Pearson 0.581 N=798
+  gap-ratio <r> for n=3: 0.644 +- 0.020 (N=130)
+  gap-ratio <r> for n=4: 0.737 +- 0.023 (N=78)
+  gap-ratio <r> for n=5: 0.654 +- 0.039 (N=33)
+  gap-ratio <r> for n=6: 0.665 +- 0.065 (N=8)
+  gap-ratio <r> all n>=3: 0.675  [Poisson 0.386, GOE 0.531, GUE 0.600, uniform 1]
+
+== Confirmed transiting (pscomppars)
+systems by multiplicity: {1: 2963, 2: 486, 3: 170, 4: 58, 5: 21, 6: 6, 7: 1, 8: 1}
+adjacent pairs: 1117  median P ratio 2.139  median Delta_H 21.2  frac Delta_H<10: 0.081
+  near 1.5: wide(0..+3%)=75 inside(-3%..0)=27
+  near 2.0: wide(0..+3%)=59 inside(-3%..0)=18
+  spacing corr (P_{j+1}/P_j vs P_{j+2}/P_{j+1}): Pearson(log) 0.181, Spearman 0.367, N=383
+  size corr (log R1 vs log R2): Pearson 0.598 N=1117
+  gap-ratio <r> for n=3: 0.662 +- 0.017 (N=170)
+  gap-ratio <r> for n=4: 0.697 +- 0.020 (N=116)
+  gap-ratio <r> for n=5: 0.665 +- 0.027 (N=63)
+  gap-ratio <r> for n=6: 0.751 +- 0.045 (N=24)
+  gap-ratio <r> for n=7: 0.826 +- 0.058 (N=5)
+  gap-ratio <r> for n=8: 0.543 +- 0.089 (N=6)
+  gap-ratio <r> all n>=3: 0.679  [Poisson 0.386, GOE 0.531, GUE 0.600, uniform 1]

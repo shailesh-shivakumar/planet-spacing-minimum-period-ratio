@@ -1,0 +1,6 @@
+BL13: interior predictions 77, hits 1 (0.013) vs null 0.006; new interior planets 3: lpd src-U +0.55, EXCL-U +1.31, src-EXCL -0.76
+BLJ15: interior predictions 57, hits 2 (0.035) vs null 0.018; new interior planets 5: lpd src-U +0.57, EXCL-U +1.33, src-EXCL -0.76
+MS21: interior predictions 196, hits 0 (0.000) vs null 0.002; new interior planets 3: lpd src-U -1.90, EXCL-U +1.20, src-EXCL -3.10
+AS17: interior predictions 171, hits 0 (0.000) vs null 0.000
+DYN20-PCM: interior predictions 31, hits 0 (0.000) vs null 0.044; new interior planets 7: lpd src-U -2.63, EXCL-U -0.21, src-EXCL -2.41
+DYN20-PRM: interior predictions 18, hits 2 (0.111) vs null 0.099; new interior planets 7: lpd src-U +0.05, EXCL-U -0.21, src-EXCL +0.26

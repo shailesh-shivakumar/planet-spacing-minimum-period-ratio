@@ -1,0 +1,8 @@
+c_true=1.4 sigma_i=1.0: N_obs(n>=3)=253 interior missed frac=0.075 | sim stats r=0.720 rho=0.130 C=0.079 sd_u=0.120 | null fit c=1.38 chi2=0.4
+c_true=1.4 sigma_i=2.0: N_obs(n>=3)=252 interior missed frac=0.137 | sim stats r=0.676 rho=0.019 C=0.107 sd_u=0.137 | null fit c=1.38 chi2=0.8
+c_true=1.5 sigma_i=1.0: N_obs(n>=3)=217 interior missed frac=0.091 | sim stats r=0.720 rho=0.067 C=0.087 sd_u=0.117 | null fit c=1.46 chi2=0.9
+c_true=1.5 sigma_i=2.0: N_obs(n>=3)=184 interior missed frac=0.156 | sim stats r=0.683 rho=0.155 C=0.137 sd_u=0.130 | null fit c=1.46 chi2=4.1
+c_true=1.6 sigma_i=1.0: N_obs(n>=3)=192 interior missed frac=0.085 | sim stats r=0.741 rho=0.155 C=0.065 sd_u=0.110 | null fit c=1.58 chi2=0.7
+c_true=1.6 sigma_i=2.0: N_obs(n>=3)=186 interior missed frac=0.151 | sim stats r=0.690 rho=0.065 C=0.123 sd_u=0.130 | null fit c=1.54 chi2=1.4
+c_true=1.7 sigma_i=1.0: N_obs(n>=3)=172 interior missed frac=0.064 | sim stats r=0.746 rho=0.088 C=0.053 sd_u=0.104 | null fit c=1.68 chi2=0.2
+c_true=1.7 sigma_i=2.0: N_obs(n>=3)=174 interior missed frac=0.119 | sim stats r=0.705 rho=0.067 C=0.105 sd_u=0.117 | null fit c=1.64 chi2=1.5

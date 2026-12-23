@@ -1,0 +1,6 @@
+9 sectors with in-transit points
+PDCSAP_FLUX : weighted in-transit deficit +201.809 +- 12.087 ppm  (chi2/dof of sector values 3.67)
+SAP_FLUX    : weighted in-transit deficit +214.127 +- 12.912 ppm  (chi2/dof of sector values 4.11)
+MOM_CENTR1  : weighted in-transit deficit +0.043 +- 0.049 mpix  (chi2/dof of sector values 0.86)
+MOM_CENTR2  : weighted in-transit deficit -0.271 +- 0.059 mpix  (chi2/dof of sector values 12.51)
+  S1 cam3 ccd3 nin=356 PDC +191+-30  SAP +219  dx -0.04+-0.19 dy -0.15+-0.35 mpix

@@ -1,0 +1,12 @@
+
+== TESS: 122 targets with nulls; null z: 95% 2.34, 99% 3.69, max 8.08; z* (<=1 false alarm) = 5.52
+   main z > z*: 7: TESS_181804752_g0 (z 12.6, SDE 10.9, P 2.7534), TESS_329148988_g0 (z 10.7, SDE 10.1, P 13.6351), TESS_167342439_g0 (z 8.3, SDE 10.8, P 28.9882), TESS_32090583_g0 (z 8.2, SDE 10.4, P 2.1468), TESS_77156829_g0 (z 7.4, SDE 8.5, P 1.3982), TESS_72668830_g0 (z 7.1, SDE 7.6, P 8.0021), TESS_270341214_g0 (z 6.5, SDE 7.5, P 19.1456)
+   tail counts main vs null-scaled: z>3: 12 vs 3.4, z>4: 10 vs 1.2, z>5: 7 vs 1.0, z>6: 7 vs 0.6
+   injection efficiency (recovered and z > z*): {6.0: 0.040983606557377046, 8.0: 0.4098360655737705, 10.0: 0.6557377049180327}
+   model: expected hidden transiting sub-threshold planets 43.0; expected detections 3.56 (our/catalogue SNR 1.04; IQR bounds 0.00-11.06)
+
+== Kepler: 462 targets with nulls; null z: 95% 2.82, 99% 5.65, max 23.40; z* (<=1 false alarm) = 9.46
+   main z > z*: 0: 
+   tail counts main vs null-scaled: z>3: 25 vs 20.4, z>4: 14 vs 10.6, z>5: 4 vs 6.6, z>6: 1 vs 4.2
+   injection efficiency (recovered and z > z*): {6.0: 0.06926406926406926, 8.0: 0.4025974025974026, 10.0: 0.7012987012987013}
+   model: expected hidden transiting sub-threshold planets 68.8; expected detections 1.96 (our/catalogue SNR 0.83; IQR bounds 0.51-3.94)

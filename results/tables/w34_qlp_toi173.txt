@@ -1,0 +1,11 @@
+QLP sectors downloaded 9, with in-transit points 9
+  S1: +241 +- 36 ppm (n=21)
+  S13: +255 +- 53 ppm (n=13)
+  S27: +358 +- 38 ppm (n=72)
+  S28: +172 +- 47 ppm (n=36)
+  S39: +245 +- 47 ppm (n=41)
+  S66: +273 +- 46 ppm (n=108)
+  S68: +151 +- 46 ppm (n=108)
+  S93: +176 +- 44 ppm (n=108)
+  S95: +196 +- 90 ppm (n=29)
+QLP weighted depth 238 +- 15 ppm (15.7 sigma); chi2/dof 2.27

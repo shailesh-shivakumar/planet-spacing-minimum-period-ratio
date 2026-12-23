@@ -1,0 +1,18 @@
+
+== Lissauer2024: 252 systems n>=3; observed r=0.665 rho=0.356 rho_all=0.327 C=0.102 sd_u=0.150
+   bootstrap sd: r=0.014 rho=0.061 rho_all=0.057 C=0.018 sd_u=0.007
+   exclusion null c=1.00: r=0.383 rho=-0.198 rho_all=-0.242 C=0.534 sd_u=0.290
+   exclusion null c=1.20: r=0.520 rho=-0.037 rho_all=-0.047 C=0.337 sd_u=0.208
+   exclusion null c=1.30: r=0.581 rho=0.095 rho_all=0.098 C=0.234 sd_u=0.177
+   exclusion null c=1.40: r=0.639 rho=0.242 rho_all=0.246 C=0.150 sd_u=0.152
+   exclusion null c=1.50: r=0.685 rho=0.399 rho_all=0.393 C=0.102 sd_u=0.133
+   exclusion null c=1.60: r=0.726 rho=0.549 rho_all=0.537 C=0.074 sd_u=0.117
+
+== confirmed transiting: 257 systems n>=3; observed r=0.679 rho=0.343 rho_all=0.372 C=0.097 sd_u=0.136
+   bootstrap sd: r=0.012 rho=0.057 rho_all=0.051 C=0.015 sd_u=0.005
+   exclusion null c=1.00: r=0.388 rho=-0.192 rho_all=-0.260 C=0.531 sd_u=0.288
+   exclusion null c=1.20: r=0.523 rho=-0.071 rho_all=-0.078 C=0.332 sd_u=0.206
+   exclusion null c=1.30: r=0.584 rho=0.043 rho_all=0.045 C=0.231 sd_u=0.176
+   exclusion null c=1.40: r=0.644 rho=0.209 rho_all=0.207 C=0.156 sd_u=0.150
+   exclusion null c=1.50: r=0.694 rho=0.382 rho_all=0.372 C=0.107 sd_u=0.130
+   exclusion null c=1.60: r=0.734 rho=0.537 rho_all=0.524 C=0.073 sd_u=0.113

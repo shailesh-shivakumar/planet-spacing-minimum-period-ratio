@@ -1,0 +1,2 @@
+Lissauer2024: N=197  size-dependent minus constant edge: -0.308 +- 0.144 nats
+non-Kepler confirmed (with radii): N=125  size-dependent minus constant edge: -0.707 +- 0.265 nats
