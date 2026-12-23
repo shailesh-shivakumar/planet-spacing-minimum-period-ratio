@@ -1,0 +1,9 @@
+source,pub_date,system,kic_or_tic,pred_label,P_pred,P_lo,P_hi,kind,notes,model,note_in_paper
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--1 PRM,12.0,7.1,13.9,extrapolated_inner,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PRM (Period Ratio),Equivalent to b?
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--1 PCM,14.0,10.0,14.8,extrapolated_inner,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PCM (Clustered Periods),
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--2 PRM,31.4,28.8,35.1,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PRM (Period Ratio),Equivalent to c?
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--2 PCM,34.0,28.0,36.4,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PCM (Clustered Periods),
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--3 PRM,89.7,78.7,105.0,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PRM (Period Ratio),Equivalent to d?
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--3 PCM,67.0,67.0,103.0,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PCM (Clustered Periods),
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--4 PRM,322.0,277.0,395.0,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PRM (Period Ratio),No equivalence
+Dietrich & Apai 2021 (arXiv:2010.14675),2020-10-27,tau Ceti,,PxP--4 PCM,468.0,406.0,468.0,interpolated,P_pred = relative-likelihood maximum; P_lo/P_hi = 16-84% interval as printed in Table 2,PCM (Clustered Periods),

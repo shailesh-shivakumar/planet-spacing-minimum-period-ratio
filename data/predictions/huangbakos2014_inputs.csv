@@ -1,0 +1,25 @@
+source,system,planet_label,P,input_provenance,kic,rp_re,snr,dsp
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-719,K00719.01,9.03,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),9950612,1.64,1048,59
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-719,K00719.02,28.12,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),9950612,0.88,77,18
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-719,K00719.03,45.9,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),9950612,1.18,184,25
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-719,K00719.04,4.159,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),9950612,0.81,405,25
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-733,K00733.01,5.92502,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10271806,2.84,328,64
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-733,K00733.02,11.3493,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10271806,2.47,195,24
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-733,K00733.03,3.13294,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10271806,1.52,60,25
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-733,K00733.04,18.6439,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10271806,2.55,13,14
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1336,K01336.01,10.2185,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),4077526,2.6,329,19
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1336,K01336.02,15.5738,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),4077526,2.6,177,11
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1336,K01336.03,40.101,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),4077526,2.7,18,13
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1336,K01336.04,4.45825,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),4077526,1.7,31,9
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1952,K01952.01,8.01035,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7747425,1.87,161,27
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1952,K01952.02,27.665,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7747425,2.06,14,17
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1952,K01952.03,5.1955,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7747425,1.25,217,15
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-1952,K01952.04,42.4699,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7747425,2.01,30,13
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2722,K02722.01,6.12482,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7673192,1.47,215,28
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2722,K02722.02,11.2428,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7673192,1.44,184,17
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2722,K02722.03,4.02871,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7673192,1.18,17,15
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2722,K02722.04,8.92108,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),7673192,1.33,142,16
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2859,K02859.01,3.446219,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10397751,1.27,89,16
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2859,K02859.02,2.005396,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10397751,0.72,99,13
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2859,K02859.03,4.288814,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10397751,0.72,105,11
+Huang & Bakos 2014 (arXiv:1405.2259),KOI-2859,K02859.04,2.905106,HB14 Table 1 'O' rows (Kepler KOI list used by HB14; Q1-Q15),10397751,0.83,150,10

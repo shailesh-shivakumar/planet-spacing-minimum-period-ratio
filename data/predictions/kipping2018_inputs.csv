@@ -1,0 +1,8 @@
+source,system,planet_label,P,input_provenance
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,b,1.510826,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,c,2.421937,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,d,4.049219,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,e,6.101013,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,f,9.20754,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,g,12.352446,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"
+Kipping 2018 RNAAS (arXiv:1807.10835),TRAPPIST-1,h,18.772866,"paper uses TRAPPIST-1 b-h but tabulates only P_h=18.767 d; P values here are from data/pscomppars.csv (NASA Exoplanet Archive, fetched 20 Dec 2026), not from the paper"

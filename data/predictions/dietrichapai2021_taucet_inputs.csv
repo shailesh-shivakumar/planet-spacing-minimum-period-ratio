@@ -1,0 +1,8 @@
+source,system,planet_label,P,input_provenance,status_in_paper,reference,used_as_dynamite_input
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,b,14.0,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Unconfirmed Candidate,\citetalias{tuo13},False
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,g,20.0,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Planet,\citetalias{fen17},True
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,c,35.4,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Unconfirmed Candidate,\citetalias{tuo13},False
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,h,49.4,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Planet,\citetalias{fen17},True
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,d,94.1,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Unconfirmed Candidate,\citetalias{tuo13},False
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,e,163.0,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Planet,"\citetalias{tuo13, fen17}",True
+Dietrich & Apai 2021 (arXiv:2010.14675),tau Ceti,f,636.0,"Table 2; used_as_dynamite_input per text ('b, c, d ... were not part of the DYNAMITE input')",Planet,"\citetalias{tuo13, fen17}",True

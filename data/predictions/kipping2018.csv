@@ -1,0 +1,7 @@
+source,pub_date,system,kic_or_tic,pred_label,P_pred,P_lo,P_hi,kind,notes
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,i (TB law),27.53,26.700000000000003,28.36,extrapolated_outer,generalised Titius-Bode extrapolation of b-h: 27.53 +/- 0.83 d
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,"i option ii (p,q)=(1,2)",25.345,,,extrapolated_outer,Laplace-resonance option compatible with TB; 4:3 with h
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,"i option iii (p,q)=(2,3), preferred",28.699,,,extrapolated_outer,Laplace-resonance option compatible with TB; 3:2 with h; called the more generously spaced choice
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,"i option (p,q)=(1,3) [rejected]",22.693,,,extrapolated_outer,Laplace-resonance option listed but judged incompatible with the TB prediction
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,"i option (p,q)=(1,1) [rejected]",39.037,,,extrapolated_outer,Laplace-resonance option listed but judged incompatible with the TB prediction
+Kipping 2018 RNAAS (arXiv:1807.10835),2018-07-27,TRAPPIST-1,,"i option (p,q)=(3,2) [rejected]",84.81,,,extrapolated_outer,Laplace-resonance option listed but judged incompatible with the TB prediction

@@ -1,0 +1,30 @@
+file,rows,systems,P_pred_missing,kind_counts
+aschwanden2017.csv,171,62.0,0.0,{'interpolated': 171}
+aschwanden2017_inputs.csv,653,189.0,,
+basant2022_epseri.csv,8,1.0,0.0,"{'extrapolated_outer': 4, 'extrapolated_inner': 3, 'interpolated': 1}"
+basant2022_epseri_inputs.csv,6,1.0,,
+bovaird2013.csv,150,70.0,0.0,"{'interpolated': 78, 'extrapolated_outer': 72}"
+bovaird2013_inputs_reconstructed.csv,270,62.0,,
+bovaird2013_inputs_reconstructed_rv.csv,34,8.0,,
+bovaird2015.csv,228,151.0,0.0,"{'extrapolated_outer': 171, 'interpolated': 57}"
+bovaird2015_inputs_reconstructed.csv,568,151.0,,
+dietrich2022_hd219134.csv,64,1.0,0.0,"{'interpolated': 32, 'extrapolated_outer': 32}"
+dietrich2022_hd219134_inputs.csv,5,1.0,,
+dietrichapai2020.csv,104,52.0,0.0,"{'interpolated': 49, 'extrapolated_outer': 38, 'extrapolated_inner': 17}"
+dietrichapai2020_inputs.csv,120,52.0,,
+dietrichapai2021_taucet.csv,8,1.0,0.0,"{'interpolated': 6, 'extrapolated_inner': 2}"
+dietrichapai2021_taucet_inputs.csv,7,1.0,,
+fangmargot2012.csv,8,8.0,8.0,{'interpolated': 8}
+fangmargot2012_inputs.csv,16,8.0,,
+huangbakos2014.csv,97,56.0,0.0,"{'extrapolated_outer': 56, 'interpolated': 41}"
+huangbakos2014_detections.csv,6,6.0,,
+huangbakos2014_excluded_systems.csv,4,4.0,,
+huangbakos2014_inputs.csv,24,6.0,,
+kipping2018.csv,6,1.0,0.0,{'extrapolated_outer': 6}
+kipping2018_inputs.csv,7,1.0,,
+mousavisadr2021.csv,426,229.0,0.0,"{'extrapolated_outer': 229, 'interpolated': 197}"
+mousavisadr2021_bl15_hits.csv,7,7.0,,
+mousavisadr2021_inputs_reconstructed.csv,825,228.0,,
+turtelboom2025_newplanets.csv,28,,,
+turtelboom2025_v1v3_2020sample.csv,204,52.0,0.0,"{'interpolated': 75, 'extrapolated_outer': 74, 'extrapolated_inner': 55}"
+turtelboom2025_v3_2024sample.csv,366,183.0,0.0,{}
